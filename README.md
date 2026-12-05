@@ -51,7 +51,7 @@ Still learning. Still struggling. Never stopping.
 
 ### ⚔️ KEEP MOVING FORWARD.
 
-**RUSTAM SULEYMANOV**
+
 
 </div>
 
