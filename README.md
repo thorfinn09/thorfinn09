@@ -1,4 +1,4 @@
-bio
-tech stack
-projects 
+bio,
+tech stack,
+projects,
 contacts 
